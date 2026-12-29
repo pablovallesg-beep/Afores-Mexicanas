@@ -1,0 +1,524 @@
+{
+ "periodo": "2016-12",
+ "fuente_url": "https://www.gob.mx/cms/uploads/attachment/file/193478/Informe_Trimestral_H_Congreso_4T2016_Final.pdf",
+ "fuente_titulo": "Informe al Congreso 4T16",
+ "aum_total_mmdp": 2754.092,
+ "aum_por_afore": [
+  {
+   "afore": "XXI-Banorte",
+   "total_mmdp": 643.845,
+   "participacion_pct": 23.38
+  },
+  {
+   "afore": "Banamex",
+   "total_mmdp": 485.506,
+   "participacion_pct": 17.63
+  },
+  {
+   "afore": "SURA",
+   "total_mmdp": 412.482,
+   "participacion_pct": 14.98
+  },
+  {
+   "afore": "Profuturo",
+   "total_mmdp": 369.905,
+   "participacion_pct": 13.43
+  },
+  {
+   "afore": "Invercap",
+   "total_mmdp": 170.427,
+   "participacion_pct": 6.19
+  },
+  {
+   "afore": "PensionISSSTE",
+   "total_mmdp": 150.521,
+   "participacion_pct": 5.47
+  },
+  {
+   "afore": "Coppel",
+   "total_mmdp": 148.923,
+   "participacion_pct": 5.41
+  },
+  {
+   "afore": "Principal",
+   "total_mmdp": 148.765,
+   "participacion_pct": 5.4
+  },
+  {
+   "afore": "Inbursa",
+   "total_mmdp": 107.239,
+   "participacion_pct": 3.89
+  },
+  {
+   "afore": "MetLife",
+   "total_mmdp": 70.05,
+   "participacion_pct": 2.54
+  },
+  {
+   "afore": "Azteca",
+   "total_mmdp": 46.427,
+   "participacion_pct": 1.69
+  }
+ ],
+ "composicion_sistema_pct": {
+  "gub": 52.8,
+  "privados_nac": 19.9,
+  "ckd": 4.5,
+  "cerpi": null,
+  "fibras": 1.7,
+  "rv_nac": 5.9,
+  "deuda_intl": 0.9,
+  "rv_intl": 13.9,
+  "mercancias": 0.2,
+  "otros": null
+ },
+ "composicion_por_afore_pct": null,
+ "extranjeros_por_afore_pct": [
+  {
+   "afore": "Azteca",
+   "pct": 13.2
+  },
+  {
+   "afore": "Banamex",
+   "pct": 13.3
+  },
+  {
+   "afore": "Coppel",
+   "pct": 12.5
+  },
+  {
+   "afore": "Inbursa",
+   "pct": 5.0
+  },
+  {
+   "afore": "Invercap",
+   "pct": 9.7
+  },
+  {
+   "afore": "MetLife",
+   "pct": 10.6
+  },
+  {
+   "afore": "PensionISSSTE",
+   "pct": 2.2
+  },
+  {
+   "afore": "Principal",
+   "pct": 14.8
+  },
+  {
+   "afore": "Profuturo",
+   "pct": 15.2
+  },
+  {
+   "afore": "SURA",
+   "pct": 12.0
+  },
+  {
+   "afore": "XXI-Banorte",
+   "pct": 14.5
+  },
+  {
+   "afore": "Sistema",
+   "pct": 12.5
+  }
+ ],
+ "rend_nominal_por_afore": {
+  "ventana": "ene-2009 a dic-2016, anualizado, rendimiento de gestion (Cuadro IV-12)",
+  "datos": [
+   {
+    "afore": "Profuturo",
+    "pct": 9.7
+   },
+   {
+    "afore": "SURA",
+    "pct": 9.7
+   },
+   {
+    "afore": "Banamex",
+    "pct": 9.4
+   },
+   {
+    "afore": "Invercap",
+    "pct": 8.7
+   },
+   {
+    "afore": "MetLife",
+    "pct": 8.6
+   },
+   {
+    "afore": "Coppel",
+    "pct": 8.6
+   },
+   {
+    "afore": "Principal",
+    "pct": 8.5
+   },
+   {
+    "afore": "Azteca",
+    "pct": 8.4
+   },
+   {
+    "afore": "XXI-Banorte",
+    "pct": 8.3
+   },
+   {
+    "afore": "PensionISSSTE",
+    "pct": 8.1
+   },
+   {
+    "afore": "Inbursa",
+    "pct": 6.4
+   },
+   {
+    "afore": "Sistema",
+    "pct": 8.9
+   }
+  ]
+ },
+ "rend_real_por_afore": {
+  "ventana": "2009 a dic-2016 (titulo del cuadro dice 'enero 2009 a junio 2016' pero nota dice cifras al cierre de dic-2016), anualizado, real, precios de gestion; solo por SIEFORE (Cuadro IV-16)",
+  "datos": [
+   {
+    "afore": "Azteca",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 0.8,
+     "SB1": 3.0,
+     "SB2": 4.2,
+     "SB3": 4.7,
+     "SB4": 5.1
+    }
+   },
+   {
+    "afore": "Banamex",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 0.9,
+     "SB1": 3.6,
+     "SB2": 4.9,
+     "SB3": 5.5,
+     "SB4": 6.6
+    }
+   },
+   {
+    "afore": "Coppel",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.2,
+     "SB1": 2.7,
+     "SB2": 4.3,
+     "SB3": 4.7,
+     "SB4": 5.1
+    }
+   },
+   {
+    "afore": "Inbursa",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.0,
+     "SB1": 2.3,
+     "SB2": 2.5,
+     "SB3": 2.9,
+     "SB4": 3.3
+    }
+   },
+   {
+    "afore": "Invercap",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 0.3,
+     "SB1": 4.0,
+     "SB2": 4.4,
+     "SB3": 5.0,
+     "SB4": 5.6
+    }
+   },
+   {
+    "afore": "MetLife",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.1,
+     "SB1": 3.4,
+     "SB2": 4.6,
+     "SB3": 5.1,
+     "SB4": 5.7
+    }
+   },
+   {
+    "afore": "PensionISSSTE",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.2,
+     "SB1": 3.8,
+     "SB2": 4.1,
+     "SB3": 4.7,
+     "SB4": 4.9
+    }
+   },
+   {
+    "afore": "Principal",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.0,
+     "SB1": 3.3,
+     "SB2": 4.5,
+     "SB3": 5.0,
+     "SB4": 5.5
+    }
+   },
+   {
+    "afore": "Profuturo",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.0,
+     "SB1": 4.0,
+     "SB2": 5.4,
+     "SB3": 6.0,
+     "SB4": 7.2
+    }
+   },
+   {
+    "afore": "SURA",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.0,
+     "SB1": 3.8,
+     "SB2": 5.2,
+     "SB3": 6.0,
+     "SB4": 7.0
+    }
+   },
+   {
+    "afore": "XXI-Banorte",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.3,
+     "SB1": 3.4,
+     "SB2": 4.3,
+     "SB3": 4.6,
+     "SB4": 5.2
+    }
+   },
+   {
+    "afore": "Sistema",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.1,
+     "SB1": 3.6,
+     "SB2": 4.6,
+     "SB3": 5.2,
+     "SB4": 5.9
+    }
+   }
+  ]
+ },
+ "irn": {
+  "fecha": "2016-12",
+  "nota": "IRN por SIEFORE basica SB1-SB4 (Cuadro IV-18); sin SB0",
+  "datos": [
+   {
+    "afore": "Azteca",
+    "SB1": 4.31,
+    "SB2": 5.55,
+    "SB3": 7.03,
+    "SB4": 7.5
+   },
+   {
+    "afore": "Banamex",
+    "SB1": 3.8,
+    "SB2": 6.47,
+    "SB3": 7.79,
+    "SB4": 8.73
+   },
+   {
+    "afore": "Coppel",
+    "SB1": 4.47,
+    "SB2": 6.09,
+    "SB3": 6.96,
+    "SB4": 7.33
+   },
+   {
+    "afore": "Inbursa",
+    "SB1": 3.59,
+    "SB2": 4.25,
+    "SB3": 4.89,
+    "SB4": 5.18
+   },
+   {
+    "afore": "Invercap",
+    "SB1": 3.85,
+    "SB2": 5.19,
+    "SB3": 7.18,
+    "SB4": 7.87
+   },
+   {
+    "afore": "MetLife",
+    "SB1": 4.14,
+    "SB2": 5.71,
+    "SB3": 7.33,
+    "SB4": 8.05
+   },
+   {
+    "afore": "PensionISSSTE",
+    "SB1": 4.37,
+    "SB2": 6.75,
+    "SB3": 8.4,
+    "SB4": 8.54
+   },
+   {
+    "afore": "Principal",
+    "SB1": 4.47,
+    "SB2": 5.77,
+    "SB3": 7.34,
+    "SB4": 7.97
+   },
+   {
+    "afore": "Profuturo",
+    "SB1": 4.19,
+    "SB2": 6.93,
+    "SB3": 8.06,
+    "SB4": 9.22
+   },
+   {
+    "afore": "SURA",
+    "SB1": 4.56,
+    "SB2": 6.98,
+    "SB3": 8.25,
+    "SB4": 9.09
+   },
+   {
+    "afore": "XXI-Banorte",
+    "SB1": 4.42,
+    "SB2": 5.5,
+    "SB3": 7.07,
+    "SB4": 7.64
+   },
+   {
+    "afore": "Sistema",
+    "SB1": 4.25,
+    "SB2": 6.11,
+    "SB3": 7.53,
+    "SB4": 8.22
+   }
+  ]
+ },
+ "cuentas_por_afore": [
+  {
+   "afore": "Azteca",
+   "cuentas": 1736922
+  },
+  {
+   "afore": "Banamex",
+   "cuentas": 9727077
+  },
+  {
+   "afore": "Coppel",
+   "cuentas": 7926121
+  },
+  {
+   "afore": "Inbursa",
+   "cuentas": 1082208
+  },
+  {
+   "afore": "Invercap",
+   "cuentas": 2488143
+  },
+  {
+   "afore": "MetLife",
+   "cuentas": 730953
+  },
+  {
+   "afore": "PensionISSSTE",
+   "cuentas": 1978885
+  },
+  {
+   "afore": "Principal",
+   "cuentas": 2782174
+  },
+  {
+   "afore": "Profuturo",
+   "cuentas": 3896652
+  },
+  {
+   "afore": "SURA",
+   "cuentas": 7230280
+  },
+  {
+   "afore": "XXI-Banorte",
+   "cuentas": 17697600
+  }
+ ],
+ "traspasos_netos_mdp": [
+  {
+   "afore": "Banamex",
+   "neto": 9932.5
+  },
+  {
+   "afore": "Profuturo",
+   "neto": 4666.2
+  },
+  {
+   "afore": "SURA",
+   "neto": 4553.9
+  },
+  {
+   "afore": "PensionISSSTE",
+   "neto": 3717.1
+  },
+  {
+   "afore": "Azteca",
+   "neto": 2313.2
+  },
+  {
+   "afore": "Coppel",
+   "neto": -1659.9
+  },
+  {
+   "afore": "MetLife",
+   "neto": -2914.2
+  },
+  {
+   "afore": "XXI-Banorte",
+   "neto": -3519.2
+  },
+  {
+   "afore": "Inbursa",
+   "neto": -5056.1
+  },
+  {
+   "afore": "Principal",
+   "neto": -5980.8
+  },
+  {
+   "afore": "Invercap",
+   "neto": -6052.6
+  }
+ ],
+ "recursos_canalizados_mmdp": {
+  "anio": 2016,
+  "imss": 158.825,
+  "issste": 30.538,
+  "ahorro_voluntario_solidario": 11.395,
+  "total": 200.758
+ },
+ "plusminusvalias_mmdp": [
+  {
+   "tipo": "Plusvalia del anio 2016 (sistema, Grafico IV-10)",
+   "monto": 76.857
+  },
+  {
+   "tipo": "Flujos netos 2016 (referencia)",
+   "monto": 136.272
+  },
+  {
+   "tipo": "Plusvalia acumulada dic-2012 a dic-2016",
+   "monto": 356.517
+  },
+  {
+   "tipo": "Plusvalia acumulada dic-2008 a dic-2016",
+   "monto": 931.3
+  }
+ ],
+ "notas": "Cuadro IV-1 (activos) imagen, leido del render. Participacion % calculada. Profuturo aparece como 'Profuturo GNP' en tablas de rendimientos/cuentas; normalizado a 'Profuturo'. 'ckd' = Estructurados (CKD; CERPI aun no relevante, 4.5%). Gub 52.8 = pesos 51.4 + divisas 1.4. Rendimiento nominal por AFORE: ventana 2009-2016 (no dic-2012 como en 2017-2018). Cuentas: total impreso; XXI-Banorte incluye 8,033,539 cuentas de asignados en Banco de Mexico. Traspasos netos: dic-2015 a nov-2016. Recursos canalizados tomados del grafico del 4T18 (millones, rotulado como miles de millones). No hay plusvalias por tipo de activo. | Verificaciones: AUM suma afores 2754.090 vs total 2754.092 (dif -0.002); composicion sistema suma 99.8; traspasos netos suman 0.1; cuentas suma 57,277,015"
+}

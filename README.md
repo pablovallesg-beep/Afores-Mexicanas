@@ -12,7 +12,10 @@ Sitio estático sin build ni dependencias. Se abre `index.html` directo en el na
   - `cartera.js`: composición del sistema, por AFORE y por SIEFORE, tenencia de bonos, instrumentos
   - `sic.js`: el análisis del SIC frente a la operación directa
   - `operacion.js`: calendario de publicaciones, flujos, incentivos, oportunidades y preguntas
-- `static/js/charts.js`: gráficas SVG mínimas
+  - `historico.js`: serie anual 2012–2026 por AFORE (activos, participación, extranjeros, IRN, rendimientos, cuentas, traspasos) y del sistema (mezcla de activos, plusvalías por instrumento, recursos canalizados). **Generado, no editar a mano.**
+  - `raw/consar_informes/*.json`: lo extraído de cada informe trimestral de CONSAR al Congreso (4T de cada año y el último de 2026), con la URL del PDF y notas de cada informe.
+- `scripts/build_historico.py`: arma `historico.js` desde `data/raw/`. Para agregar un informe nuevo: guardar su JSON en `data/raw/consar_informes/` y correr `python scripts/build_historico.py`.
+- `static/js/charts.js`: gráficas con d3 (líneas con resalte, áreas apiladas, treemap, bump, waffle, trayectoria de límites, abanico, calendario)
 - `static/js/app.js`: pinta las pestañas a partir de los datos
 
 ## Fuentes para actualizar

@@ -4,73 +4,177 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>AFOREs en México: cómo piensan, qué pueden y cómo servirlas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="static/css/site.css">
 </head>
 <body>
 <div class="wrap">
   <header class="top">
-    <h1>AFOREs en México</h1>
-    <p class="lede">Cómo están hechas, qué les permite la regla, dónde está su dinero y cómo se mueve, qué publican y cuándo, y dónde puede aportar valor una casa de bolsa mexicana.</p>
-    <p class="stamp">Investigación al 28-dic-2026. Cada cifra trae su fecha de corte y su fuente; lo que es inferencia está marcado como tal.</p>
+    <div>
+      <h1>AFOREs <span>en México</span></h1>
+      <p class="lede">Cómo están hechas, cómo han crecido, en qué invierten, qué les permite la regla y dónde puede aportar valor una casa de bolsa mexicana.</p>
+    </div>
+    <div class="stamp" id="stamp"></div>
   </header>
 
   <nav class="tabs" role="tablist" aria-label="Secciones">
     <button role="tab" data-tab="resumen">Resumen</button>
+    <button role="tab" data-tab="afore">Por AFORE</button>
+    <button role="tab" data-tab="historia">Historia del sistema</button>
     <button role="tab" data-tab="crecimiento">Crecimiento</button>
+    <button role="tab" data-tab="cartera">Cartera hoy</button>
     <button role="tab" data-tab="regulacion">Marco regulatorio</button>
     <button role="tab" data-tab="sic">¿Por qué no el SIC?</button>
-    <button role="tab" data-tab="cartera">Cartera e instrumentos</button>
     <button role="tab" data-tab="flujos">Flujos y calendario</button>
     <button role="tab" data-tab="servir">Cómo servirlas</button>
   </nav>
 
-  <!-- RESUMEN -->
+  <!-- ============ RESUMEN ============ -->
   <section class="tab" id="resumen">
     <h2>El sistema en una página</h2>
-    <p class="intro">Diez administradoras, unos 70 millones de cuentas y alrededor de 9 billones de pesos que crecen ~20% al año porque la reforma de 2020 más que duplica las aportaciones hacia 2030.</p>
+    <p class="intro" id="resumen-intro"></p>
     <div class="grid kpis" id="kpis"></div>
-    <div class="grid two">
+    <div class="grid wide-left">
       <div class="card">
-        <h3>Activos del sistema</h3>
-        <p class="sub">Billones de pesos al cierre de cada año. Las barras claras son estimaciones.</p>
-        <div class="chart" id="ch-aum"></div>
+        <h3>Cómo se repartieron 13 años de crecimiento</h3>
+        <p class="sub">Activos por AFORE, miles de millones de pesos al cierre de cada año. Pasa el cursor para ver cada una.</p>
+        <div class="chart" id="ch-res-stack"></div>
       </div>
       <div class="card">
-        <h3>Activos por AFORE</h3>
-        <p class="sub">Billones de pesos, jun-2026. Cuatro AFOREs sin dato público agrupadas.</p>
-        <div class="chart" id="ch-afores"></div>
+        <h3>Quién administra el dinero hoy</h3>
+        <p class="sub" id="treemap-sub"></p>
+        <div class="chart" id="ch-treemap"></div>
       </div>
-    </div>
-    <div class="card">
-      <h3>Quién es quién</h3>
-      <p class="sub">Dueño, tamaño y lo que la distingue.</p>
-      <div class="tbl-wrap"><table id="tb-afores"></table></div>
     </div>
     <div class="card">
       <h3>Cómo piensan: los incentivos que explican lo que hacen</h3>
       <p class="sub">Síntesis propia a partir de la regulación y de los datos de este tablero.</p>
-      <div class="grid cards" id="mentalidad"></div>
+      <div class="mind" id="mentalidad"></div>
     </div>
   </section>
 
-  <!-- CRECIMIENTO -->
-  <section class="tab" id="crecimiento" hidden>
-    <h2>Cuánto van a crecer</h2>
-    <p class="intro">El crecimiento tiene dos motores: la cuota patronal, que sube cada enero hasta 2030, y los rendimientos (más de la mitad del saldo actual son rendimientos acumulados). Ninguna proyección es oficial y vinculante.</p>
+  <!-- ============ POR AFORE ============ -->
+  <section class="tab" id="afore" hidden>
+    <h2>Análisis por AFORE</h2>
+    <p class="intro">Elige una AFORE. En todas las gráficas aparece en azul y las demás en gris, para que veas siempre dónde está contra el resto.</p>
+    <div class="chips" id="afore-chips" role="group" aria-label="Elegir AFORE"></div>
+    <div class="profile" id="afore-profile"></div>
+    <div class="callout" id="afore-lectura"></div>
     <div class="grid two">
       <div class="card">
-        <h3>Proyecciones de activos a 2030</h3>
-        <p class="sub">Billones de pesos. Hoy: ~9.1.</p>
-        <div class="chart" id="ch-proy"></div>
+        <h3>Activos administrados</h3>
+        <p class="sub">Miles de millones de pesos al cierre de cada año.</p>
+        <div class="chart" id="ch-af-aum"></div>
       </div>
       <div class="card">
-        <h3>Proyecciones de largo plazo</h3>
-        <p class="sub">Billones de pesos, según la fuente.</p>
-        <div class="tbl-wrap"><table id="tb-proy"></table></div>
+        <h3>Lugar por tamaño de activos</h3>
+        <p class="sub">Ranking de las 10 AFOREs actuales por activos, cada año.</p>
+        <div class="chart" id="ch-af-bump"></div>
+      </div>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <h3>Participación de mercado</h3>
+        <p class="sub">% de los activos del sistema.</p>
+        <div class="chart" id="ch-af-share"></div>
+      </div>
+      <div class="card">
+        <h3>Traspasos netos</h3>
+        <p class="sub">Dinero que ganó (o perdió) por trabajadores que se cambiaron de AFORE, miles de millones de pesos.</p>
+        <div class="chart" id="ch-af-trasp"></div>
+      </div>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <h3>Inversión en valores extranjeros</h3>
+        <p class="sub">% de sus activos. Línea punteada: límite legal de 20%. Los saltos de 2018–2020 pueden venir de cambios de metodología entre informes: cotejar antes de citar.</p>
+        <div class="chart" id="ch-af-ext"></div>
+      </div>
+      <div class="card">
+        <h3>Mezcla de activos contra el sistema</h3>
+        <p class="sub">% de activos, sep-2026. Azul: la AFORE; gris: promedio simple de las 10.</p>
+        <div class="chart" id="ch-af-mix"></div>
+      </div>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <h3>IRN promedio de sus SIEFOREs</h3>
+        <p class="sub">Indicador de Rendimiento Neto, % nominal, promedio simple de sus SIEFOREs básicas. Hasta 2018 son SB1–SB4; desde 2019, las generacionales.</p>
+        <div class="chart" id="ch-af-irn"></div>
+      </div>
+      <div class="card">
+        <h3>IRN por SIEFORE: dónde queda contra sus pares</h3>
+        <p class="sub" id="af-strip-sub"></p>
+        <div class="chart" id="ch-af-strip"></div>
+      </div>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <h3>Rendimiento de gestión reportado</h3>
+        <p class="sub">% nominal anualizado antes de comisiones. La ventana de medición cambia: 2009→año hasta 2016 y 2019–2024; 2012→año en 2017–18; dic-2019→año desde 2025.</p>
+        <div class="chart" id="ch-af-rend"></div>
+      </div>
+      <div class="card">
+        <h3>Cuentas administradas</h3>
+        <p class="sub">Millones. Cortes metodológicos: desde 2024 se excluyen cuentas del Fondo de Pensiones para el Bienestar; ~9 mn de cuentas con recursos en Banxico pasaron de Azteca a XXI Banorte en 2026.</p>
+        <div class="chart" id="ch-af-cuentas"></div>
       </div>
     </div>
     <div class="card">
-      <h3>Cuota patronal de Cesantía y Vejez por rango salarial</h3>
+      <h3>La AFORE en números, año por año</h3>
+      <div class="tbl-wrap"><table id="tb-af-hist"></table></div>
+      <p class="src" id="af-src"></p>
+    </div>
+  </section>
+
+  <!-- ============ HISTORIA ============ -->
+  <section class="tab" id="historia" hidden>
+    <h2>Cómo ha cambiado el sistema</h2>
+    <p class="intro">Trece años de informes trimestrales de CONSAR al Congreso, un corte por año.</p>
+    <div class="card">
+      <h3>La mezcla de activos, año por año</h3>
+      <p class="sub">% de los activos netos. "Otros" incluye derivados, reportos y depósitos; antes de 2021 se calcula como el resto.</p>
+      <div class="chart" id="ch-hist-mix"></div>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <h3>Qué subió y qué bajó</h3>
+        <p class="sub" id="slope-sub"></p>
+        <div class="chart" id="ch-hist-slope"></div>
+      </div>
+      <div class="card">
+        <h3>Participación de mercado</h3>
+        <p class="sub">% de los activos del sistema. Profuturo y SURA crecieron a costa de XXI Banorte y Banamex.</p>
+        <div class="chart" id="ch-hist-share"></div>
+      </div>
+    </div>
+    <div class="grid two">
+      <div class="card">
+        <h3>Recursos que entran cada año</h3>
+        <p class="sub">Aportaciones canalizadas a las AFOREs, miles de millones de pesos. El salto desde 2023 es la reforma de 2020.</p>
+        <div class="chart" id="ch-hist-flujos"></div>
+        <div class="legend" id="lg-hist-flujos"></div>
+      </div>
+      <div class="card">
+        <h3>De dónde vinieron las ganancias</h3>
+        <p class="sub">Plusvalías (azul) y minusvalías (gris) por tipo de instrumento, miles de millones de pesos.</p>
+        <div class="tbl-wrap"><table id="tb-plusvalias"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CRECIMIENTO ============ -->
+  <section class="tab" id="crecimiento" hidden>
+    <h2>Cuánto van a crecer</h2>
+    <p class="intro">Dos motores: la cuota patronal, que sube cada enero hasta 2030, y los rendimientos (más de la mitad del saldo actual son rendimientos acumulados). Ninguna proyección es oficial y vinculante.</p>
+    <div class="card">
+      <h3>De dónde venimos y a dónde podrían llegar</h3>
+      <p class="sub">Billones de pesos. Línea oscura: histórico. Punteadas: cada proyección publicada. Banda: rango entre ellas.</p>
+      <div class="chart" id="ch-fan"></div>
+    </div>
+    <div class="card">
+      <h3>Cuota patronal de Cesantía y Vejez</h3>
       <p class="sub" id="ceav-nota"></p>
       <div class="tbl-wrap"><table id="tb-ceav"></table></div>
     </div>
@@ -81,139 +185,33 @@
         <div class="chart" id="ch-com"></div>
       </div>
       <div class="card">
-        <h3>Flujos anuales</h3>
-        <p class="sub">Miles de millones de pesos.</p>
-        <div class="tbl-wrap"><table id="tb-flujos"></table></div>
-        <p class="sub" id="flujos-nota" style="margin-top:10px"></p>
-      </div>
-    </div>
-    <div class="grid two">
-      <div class="card">
         <h3>Minusvalías: los peores episodios</h3>
         <p class="sub">Miles de millones de pesos. Pérdidas no realizadas: no vendieron.</p>
         <div class="chart" id="ch-minus"></div>
       </div>
-      <div class="card" id="fpb"></div>
     </div>
   </section>
 
-  <!-- REGULACION -->
-  <section class="tab" id="regulacion" hidden>
-    <h2>Qué pueden y qué no</h2>
-    <p class="intro">Tres capas: la Ley del SAR (LSAR), las Disposiciones de carácter general en materia financiera (CUF) y el régimen de inversión con sus anexos. Los límites bajan conforme el cohorte envejece.</p>
-    <div class="card">
-      <h3>Límites máximos por SIEFORE generacional</h3>
-      <p class="sub" id="lim-sub"></p>
-      <div class="tbl-wrap"><table id="tb-limites"></table></div>
-    </div>
-    <div class="grid two">
-      <div class="card">
-        <h3>Límites iguales para todas</h3>
-        <div class="tbl-wrap"><table id="tb-uniformes"></table></div>
-      </div>
-      <div class="card">
-        <h3>Concentración por emisor y contraparte</h3>
-        <div class="tbl-wrap"><table id="tb-conc"></table></div>
-      </div>
-    </div>
-    <div class="card">
-      <h3>Reglas que tocan directamente a un bróker</h3>
-      <div class="tbl-wrap"><table id="tb-broker"></table></div>
-    </div>
-    <div class="grid two">
-      <div class="card">
-        <h3>Autoridades</h3>
-        <div class="tbl-wrap"><table id="tb-autoridades"></table></div>
-      </div>
-      <div class="card">
-        <h3>Gobierno interno de cada AFORE</h3>
-        <div class="tbl-wrap"><table id="tb-gobierno"></table></div>
-      </div>
-    </div>
-    <div class="grid two">
-      <div class="card">
-        <h3>SIEFOREs generacionales</h3>
-        <p id="siefores-texto"></p>
-        <ul class="clean" id="siefores-lista"></ul>
-      </div>
-      <div class="card">
-        <h3>Reformas recientes</h3>
-        <ol class="timeline" id="reformas"></ol>
-      </div>
-    </div>
-    <div class="card">
-      <h3>Qué tienen que publicar</h3>
-      <div class="tbl-wrap"><table id="tb-divulgacion"></table></div>
-    </div>
-  </section>
-
-  <!-- SIC -->
-  <section class="tab" id="sic" hidden>
-    <h2>¿Por qué operan directo en el extranjero y no por el SIC?</h2>
-    <p class="intro">La regla lo permite desde hace años y la economía lo favorece para tickets grandes. Lo que no está documentado en público es cuánto flujo ya se fue.</p>
-    <div class="callout warn"><p id="sic-veredicto"></p></div>
-    <div class="grid two">
-      <div class="card">
-        <h3>Importe promedio diario del SIC</h3>
-        <p class="sub">Millones de pesos, Grupo BMV.</p>
-        <div class="chart" id="ch-sic"></div>
-        <p class="sub" id="sic-vol-nota" style="margin-top:10px"></p>
-      </div>
-      <div class="card">
-        <h3>Cómo se llegó aquí</h3>
-        <ol class="timeline" id="sic-hab"></ol>
-      </div>
-    </div>
-    <div class="card">
-      <h3>Las razones, de mayor a menor peso</h3>
-      <p class="sub">Verde: documentado. Ámbar: inferencia nuestra.</p>
-      <div class="tbl-wrap"><table id="tb-razones"></table></div>
-    </div>
-    <div class="grid two">
-      <div class="card">
-        <h3>Cómo probar la hipótesis</h3>
-        <ul class="clean" id="sic-medir"></ul>
-      </div>
-      <div class="card">
-        <h3>Cómo reaccionó el mercado</h3>
-        <div class="tbl-wrap"><table id="tb-reaccion"></table></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CARTERA -->
+  <!-- ============ CARTERA ============ -->
   <section class="tab" id="cartera" hidden>
-    <h2>Dónde está el dinero</h2>
+    <h2>Dónde está el dinero hoy</h2>
     <p class="intro">La mitad en deuda del gobierno, una séptima parte en acciones del extranjero y una parte creciente en alternativos.</p>
-    <div class="grid two">
-      <div class="card">
-        <h3>Composición del sistema</h3>
-        <p class="sub">% de activos netos.</p>
-        <div class="chart" id="ch-comp"></div>
-        <div class="legend" id="lg-comp"></div>
-      </div>
-      <div class="card">
-        <h3>Qué cambió</h3>
-        <ul class="clean" id="lecturas"></ul>
-      </div>
+    <div class="card">
+      <h3>Cuánto del mercado de bonos tienen</h3>
+      <p class="sub" id="tenencia-sub"></p>
+      <div class="grid kpis" id="waffles"></div>
+      <p class="src" id="tenencia-nota"></p>
+    </div>
+    <div class="card">
+      <h3>De joven a pensionado: la cartera por SIEFORE</h3>
+      <p class="sub">% de activos netos, mar-2026. Cada barra es un cohorte de nacimiento.</p>
+      <div class="chart" id="ch-siefore"></div>
+      <div class="legend" id="lg-siefore"></div>
     </div>
     <div class="card">
       <h3>Cartera por AFORE</h3>
-      <p class="sub">% de activos, sep-2026. En negritas, el máximo de cada columna.</p>
+      <p class="sub">% de activos, sep-2026. Más azul = más peso en esa clase, comparado con las demás AFOREs.</p>
       <div class="tbl-wrap"><table id="tb-porafore"></table></div>
-    </div>
-    <div class="grid two">
-      <div class="card">
-        <h3>Cartera por SIEFORE: de joven a pensionado</h3>
-        <p class="sub">% de activos, sep-2025.</p>
-        <div class="tbl-wrap"><table id="tb-porsiefore"></table></div>
-      </div>
-      <div class="card">
-        <h3>Qué tanto del mercado de bonos tienen</h3>
-        <p class="sub">% del saldo en circulación en manos de SIEFOREs, 24-abr-2026.</p>
-        <div class="chart" id="ch-tenencia"></div>
-        <p class="sub" id="tenencia-nota" style="margin-top:10px"></p>
-      </div>
     </div>
     <div class="card">
       <h3>Instrumentos: para qué los usan y dónde entra un bróker</h3>
@@ -226,10 +224,86 @@
     </div>
   </section>
 
-  <!-- FLUJOS -->
+  <!-- ============ REGULACION ============ -->
+  <section class="tab" id="regulacion" hidden>
+    <h2>Qué pueden y qué no</h2>
+    <p class="intro">Tres capas: la Ley del SAR (LSAR), las Disposiciones de carácter general en materia financiera (CUF) y el régimen de inversión. Los límites bajan conforme el cohorte envejece.</p>
+    <div class="card">
+      <h3>La trayectoria de los límites contra lo que realmente tienen</h3>
+      <p class="sub">% máximo del activo (líneas punteadas, dic-2025) y posición real (puntos, mar-2026). Pasa el cursor sobre un punto para ver qué tanto del límite usan.</p>
+      <div class="chart" id="ch-glide"></div>
+      <div class="legend" id="lg-glide"></div>
+    </div>
+    <div class="card">
+      <h3>Límites máximos por SIEFORE generacional</h3>
+      <p class="sub" id="lim-sub"></p>
+      <div class="tbl-wrap"><table id="tb-limites"></table></div>
+    </div>
+    <div class="grid two">
+      <div class="card"><h3>Límites iguales para todas</h3><div class="tbl-wrap"><table id="tb-uniformes"></table></div></div>
+      <div class="card"><h3>Concentración por emisor y contraparte</h3><div class="tbl-wrap"><table id="tb-conc"></table></div></div>
+    </div>
+    <div class="card">
+      <h3>Reglas que tocan directamente a un bróker</h3>
+      <div class="tbl-wrap"><table id="tb-broker"></table></div>
+    </div>
+    <div class="grid two">
+      <div class="card"><h3>Autoridades</h3><div class="tbl-wrap"><table id="tb-autoridades"></table></div></div>
+      <div class="card"><h3>Gobierno interno de cada AFORE</h3><div class="tbl-wrap"><table id="tb-gobierno"></table></div></div>
+    </div>
+    <div class="grid two">
+      <div class="card"><h3>SIEFOREs generacionales</h3><p id="siefores-texto"></p></div>
+      <div class="card"><h3>Reformas recientes</h3><ol class="timeline" id="reformas"></ol></div>
+    </div>
+    <div class="card">
+      <h3>Qué tienen que publicar</h3>
+      <div class="tbl-wrap"><table id="tb-divulgacion"></table></div>
+    </div>
+  </section>
+
+  <!-- ============ SIC ============ -->
+  <section class="tab" id="sic" hidden>
+    <h2>¿Por qué operan directo en el extranjero y no por el SIC?</h2>
+    <p class="intro">La regla lo permite desde hace años y la economía lo favorece para tickets grandes. Lo que no está documentado en público es cuánto flujo ya se fue.</p>
+    <div class="callout warn"><p id="sic-veredicto"></p></div>
+    <div class="grid two">
+      <div class="card">
+        <h3>Exposición al extranjero, AFORE por AFORE</h3>
+        <p class="sub">Valores extranjeros, % de activos por AFORE. La línea azul es el promedio de las AFOREs; la punteada, el límite de 20%.</p>
+        <div class="chart" id="ch-sic-ext"></div>
+      </div>
+      <div class="card">
+        <h3>Importe promedio diario del SIC</h3>
+        <p class="sub">Millones de pesos, Grupo BMV.</p>
+        <div class="chart" id="ch-sic"></div>
+        <p class="src" id="sic-vol-nota"></p>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Las razones, de mayor a menor peso</h3>
+      <p class="sub">Azul: documentado. Naranja: inferencia nuestra.</p>
+      <div class="tbl-wrap"><table id="tb-razones"></table></div>
+    </div>
+    <div class="grid two">
+      <div class="card"><h3>Cómo se llegó aquí</h3><ol class="timeline" id="sic-hab"></ol></div>
+      <div class="card">
+        <h3>Cómo probar la hipótesis</h3>
+        <ul class="clean" id="sic-medir"></ul>
+        <h3 style="margin-top:18px">Cómo reaccionó el mercado</h3>
+        <div class="tbl-wrap"><table id="tb-reaccion"></table></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FLUJOS ============ -->
   <section class="tab" id="flujos" hidden>
     <h2>Cómo se mueve el dinero y qué publican</h2>
     <p class="intro">Si sabes cuándo entra la caja, cuándo sale el dato y cuál es el marcador que persiguen, sabes cuándo llamar.</p>
+    <div class="card">
+      <h3>Un año típico de las AFOREs</h3>
+      <p class="sub">Entradas de dinero (azul) y publicaciones (navy). Pasa el cursor sobre cada marca.</p>
+      <div class="chart" id="ch-cal"></div>
+    </div>
     <div class="card">
       <h3>Calendario de publicaciones</h3>
       <div class="tbl-wrap"><table id="tb-pub"></table></div>
@@ -238,22 +312,17 @@
       <h3>Entradas y salidas de dinero</h3>
       <div class="tbl-wrap"><table id="tb-flujosop"></table></div>
     </div>
-    <div class="card">
-      <h3>IRN por AFORE y SIEFORE</h3>
-      <p class="sub" id="irn-sub"></p>
-      <div class="tbl-wrap"><table id="tb-irn"></table></div>
-    </div>
-    <div class="card">
-      <h3>Traspasos netos</h3>
-      <p class="sub" id="trasp-sub"></p>
-      <div class="chart" id="ch-trasp"></div>
-    </div>
   </section>
 
-  <!-- SERVIR -->
+  <!-- ============ SERVIR ============ -->
   <section class="tab" id="servir" hidden>
     <h2>Dónde puede ganar una casa de bolsa mexicana</h2>
     <p class="intro">El flujo de RV internacional es el más fácil de perder. Los negocios grandes y defendibles son la deuda local, la originación y los alternativos, donde la regla y el tamaño del mercado juegan a tu favor.</p>
+    <div class="card">
+      <h3>El tamaño de cada oportunidad</h3>
+      <p class="sub">Miles de millones de pesos que las AFOREs tienen en cada clase de activo (sep-2026 × activos totales).</p>
+      <div class="chart" id="ch-servir"></div>
+    </div>
     <div class="card">
       <h3>Líneas de negocio</h3>
       <div class="tbl-wrap"><table id="tb-servir"></table></div>
@@ -265,15 +334,17 @@
   </section>
 
   <footer class="foot">
-    Fuentes principales: CONSAR (SISET, Informes al Congreso, comunicados), LSAR, CUF, Banxico, SHCP, Grupo BMV y prensa especializada (Expansión, El Economista, Funds Society, El CEO). Las cifras de 2026 que vienen de prensa deben cotejarse en SISET antes de citarse. Los datos viven en <code>data/*.js</code>.
+    Fuentes principales: CONSAR (informes trimestrales al Congreso 2013–2026, comunicados, límites de inversión), LSAR, CUF, Banxico, SHCP, Grupo BMV y prensa especializada. Las cifras de prensa de 2026 deben cotejarse en SISET antes de citarse. Los datos viven en <code>data/</code>; la serie histórica se arma con <code>scripts/build_historico.py</code>.
   </footer>
 </div>
 
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
 <script src="data/mercado.js"></script>
 <script src="data/regulacion.js"></script>
 <script src="data/cartera.js"></script>
 <script src="data/sic.js"></script>
 <script src="data/operacion.js"></script>
+<script src="data/historico.js"></script>
 <script src="static/js/charts.js"></script>
 <script src="static/js/app.js"></script>
 </body>

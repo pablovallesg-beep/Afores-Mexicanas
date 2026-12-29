@@ -64,6 +64,23 @@ AFORES.cartera = {
     fuente: "CONSAR, Informe al Congreso 3T25, cuadro 3-2 (https://cronica.diputados.gob.mx/PDF/66/2025/nov/251125-3.pdf)"
   },
 
+  // Composición completa por SIEFORE, mar-2026 (Informe al Congreso 1T26, cuadro 3-2). % de activos netos.
+  porSiefore26: {
+    corte: "mar-2026",
+    siefores: ["Inicial", "95-99", "90-94", "85-89", "80-84", "75-79", "70-74", "65-69", "60-64", "Pensiones"],
+    clases: [
+      { clase: "Deuda gubernamental", v: [46.9, 47.2, 46.1, 46.7, 47.9, 49.2, 51.4, 57.4, 60.9, 75.0] },
+      { clase: "Privados nacionales", v: [13.9, 13.5, 13.1, 12.5, 12.2, 12.3, 12.2, 11.3, 14.2, 7.8] },
+      { clase: "CKD + CERPI", v: [4.8, 7.2, 9.4, 9.8, 10.1, 9.9, 8.5, 6.5, 6.1, 0.5] },
+      { clase: "FIBRAs", v: [4.0, 3.6, 3.7, 3.5, 3.3, 3.1, 3.0, 2.9, 3.2, 2.2] },
+      { clase: "RV nacional", v: [9.6, 9.3, 9.0, 8.9, 8.5, 7.7, 6.9, 5.5, 3.4, 2.1] },
+      { clase: "RV internacional", v: [14.8, 14.4, 14.0, 13.8, 13.0, 12.8, 12.8, 10.9, 6.7, 5.9] },
+      { clase: "Deuda internacional", v: [0.3, 0.3, 0.4, 0.4, 0.4, 0.6, 0.9, 1.1, 1.5, 2.3] },
+      { clase: "Mercancías y otros", v: [5.6, 4.5, 4.3, 4.3, 4.6, 4.4, 4.4, 4.1, 4.2, 4.1] }
+    ],
+    fuente: "https://www.gob.mx/cms/uploads/attachment/file/1081744/INFORME_TRIMESTRAL_1T26.pdf"
+  },
+
   // Participación de las SIEFOREs en el saldo en circulación de cada bono. Banxico vía SHCP, 24-abr-2026.
   tenencia: {
     corte: "24-abr-2026",

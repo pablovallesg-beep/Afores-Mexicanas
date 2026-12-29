@@ -1,0 +1,528 @@
+{
+ "periodo": "2018-12",
+ "fuente_url": "https://www.gob.mx/cms/uploads/attachment/file/441102/InformeTrimestral_cuarto_trimestre_2018.pdf",
+ "fuente_titulo": "Informe al Congreso 4T18",
+ "aum_total_mmdp": 3312.85,
+ "aum_por_afore": [
+  {
+   "afore": "XXI-Banorte",
+   "total_mmdp": 744.429,
+   "participacion_pct": 22.47
+  },
+  {
+   "afore": "Citibanamex",
+   "total_mmdp": 593.75,
+   "participacion_pct": 17.92
+  },
+  {
+   "afore": "SURA",
+   "total_mmdp": 489.856,
+   "participacion_pct": 14.79
+  },
+  {
+   "afore": "Profuturo",
+   "total_mmdp": 487.134,
+   "participacion_pct": 14.7
+  },
+  {
+   "afore": "Invercap",
+   "total_mmdp": 168.861,
+   "participacion_pct": 5.1
+  },
+  {
+   "afore": "PensionISSSTE",
+   "total_mmdp": 206.328,
+   "participacion_pct": 6.23
+  },
+  {
+   "afore": "Principal",
+   "total_mmdp": 224.193,
+   "participacion_pct": 6.77
+  },
+  {
+   "afore": "Coppel",
+   "total_mmdp": 204.496,
+   "participacion_pct": 6.17
+  },
+  {
+   "afore": "Inbursa",
+   "total_mmdp": 119.417,
+   "participacion_pct": 3.6
+  },
+  {
+   "afore": "Azteca",
+   "total_mmdp": 74.385,
+   "participacion_pct": 2.25
+  }
+ ],
+ "composicion_sistema_pct": {
+  "gub": 51.4,
+  "privados_nac": 19.1,
+  "ckd": 6.1,
+  "cerpi": null,
+  "fibras": 2.6,
+  "rv_nac": 6.2,
+  "deuda_intl": 1.0,
+  "rv_intl": 13.2,
+  "mercancias": 0.3,
+  "otros": null
+ },
+ "composicion_por_afore_pct": null,
+ "extranjeros_por_afore_pct": [
+  {
+   "afore": "Azteca",
+   "pct": 12.5
+  },
+  {
+   "afore": "Citibanamex",
+   "pct": 10.3
+  },
+  {
+   "afore": "Coppel",
+   "pct": 17.9
+  },
+  {
+   "afore": "Inbursa",
+   "pct": 6.1
+  },
+  {
+   "afore": "Invercap",
+   "pct": 4.1
+  },
+  {
+   "afore": "PensionISSSTE",
+   "pct": 6.1
+  },
+  {
+   "afore": "Principal",
+   "pct": 12.4
+  },
+  {
+   "afore": "Profuturo",
+   "pct": 11.5
+  },
+  {
+   "afore": "SURA",
+   "pct": 10.5
+  },
+  {
+   "afore": "XXI-Banorte",
+   "pct": 12.0
+  },
+  {
+   "afore": "Sistema",
+   "pct": 10.8
+  }
+ ],
+ "rend_nominal_por_afore": {
+  "ventana": "dic-2012 a dic-2018, anualizado, rendimiento de gestion (Cuadro 3.13; excluye SB0)",
+  "datos": [
+   {
+    "afore": "Profuturo",
+    "pct": 6.7
+   },
+   {
+    "afore": "Coppel",
+    "pct": 6.5
+   },
+   {
+    "afore": "Inbursa",
+    "pct": 6.1
+   },
+   {
+    "afore": "SURA",
+    "pct": 5.9
+   },
+   {
+    "afore": "Azteca",
+    "pct": 5.4
+   },
+   {
+    "afore": "Citibanamex",
+    "pct": 5.2
+   },
+   {
+    "afore": "PensionISSSTE",
+    "pct": 4.9
+   },
+   {
+    "afore": "Principal",
+    "pct": 4.8
+   },
+   {
+    "afore": "XXI-Banorte",
+    "pct": 4.6
+   },
+   {
+    "afore": "Invercap",
+    "pct": 4.0
+   },
+   {
+    "afore": "Sistema",
+    "pct": 5.4
+   }
+  ]
+ },
+ "rend_real_por_afore": {
+  "ventana": "dic-2012 a dic-2018, anualizado, real, precios de gestion; solo por SIEFORE (Cuadro 3.17), sin agregado por AFORE",
+  "datos": [
+   {
+    "afore": "Azteca",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.3,
+     "SB1": 1.0,
+     "SB2": 1.0,
+     "SB3": 1.1,
+     "SB4": 1.6
+    }
+   },
+   {
+    "afore": "Citibanamex",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.5,
+     "SB1": 0.6,
+     "SB2": 1.0,
+     "SB3": 1.0,
+     "SB4": 1.2
+    }
+   },
+   {
+    "afore": "Coppel",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.6,
+     "SB1": 0.9,
+     "SB2": 2.0,
+     "SB3": 2.3,
+     "SB4": 2.5
+    }
+   },
+   {
+    "afore": "Inbursa",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.4,
+     "SB1": 1.7,
+     "SB2": 1.7,
+     "SB3": 2.1,
+     "SB4": 2.3
+    }
+   },
+   {
+    "afore": "Invercap",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.1,
+     "SB1": 0.5,
+     "SB2": 0.0,
+     "SB3": -0.1,
+     "SB4": -0.2
+    }
+   },
+   {
+    "afore": "PensionISSSTE",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.5,
+     "SB1": 1.2,
+     "SB2": 0.8,
+     "SB3": 0.9,
+     "SB4": 0.6
+    }
+   },
+   {
+    "afore": "Principal",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.5,
+     "SB1": 0.2,
+     "SB2": 0.6,
+     "SB3": 0.7,
+     "SB4": 0.8
+    }
+   },
+   {
+    "afore": "Profuturo",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.4,
+     "SB1": 1.0,
+     "SB2": 2.2,
+     "SB3": 2.6,
+     "SB4": 3.3
+    }
+   },
+   {
+    "afore": "SURA",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.3,
+     "SB1": 1.1,
+     "SB2": 1.5,
+     "SB3": 1.7,
+     "SB4": 2.2
+    }
+   },
+   {
+    "afore": "XXI-Banorte",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.5,
+     "SB1": 0.4,
+     "SB2": 0.6,
+     "SB3": 0.5,
+     "SB4": 0.6
+    }
+   },
+   {
+    "afore": "Sistema",
+    "pct": null,
+    "por_siefore": {
+     "SB0": 1.5,
+     "SB1": 0.8,
+     "SB2": 1.1,
+     "SB3": 1.3,
+     "SB4": 1.5
+    }
+   }
+  ]
+ },
+ "irn": {
+  "fecha": "2018-12",
+  "nota": "IRN por SIEFORE basica (Cuadro 3.19), promedio movil 6 meses",
+  "datos": [
+   {
+    "afore": "Azteca",
+    "SB0": 6.37,
+    "SB1": 4.81,
+    "SB2": 4.94,
+    "SB3": 5.44,
+    "SB4": 5.89
+   },
+   {
+    "afore": "Citibanamex",
+    "SB0": 6.61,
+    "SB1": 4.24,
+    "SB2": 4.85,
+    "SB3": 6.0,
+    "SB4": 6.65
+   },
+   {
+    "afore": "Coppel",
+    "SB0": 6.63,
+    "SB1": 4.71,
+    "SB2": 5.97,
+    "SB3": 6.13,
+    "SB4": 6.51
+   },
+   {
+    "afore": "Inbursa",
+    "SB0": 6.61,
+    "SB1": 5.68,
+    "SB2": 4.74,
+    "SB3": 5.44,
+    "SB4": 5.78
+   },
+   {
+    "afore": "Invercap",
+    "SB0": 6.44,
+    "SB1": 4.15,
+    "SB2": 4.11,
+    "SB3": 4.61,
+    "SB4": 5.1
+   },
+   {
+    "afore": "PensionISSSTE",
+    "SB0": 6.59,
+    "SB1": 4.85,
+    "SB2": 4.56,
+    "SB3": 6.07,
+    "SB4": 5.9
+   },
+   {
+    "afore": "Principal",
+    "SB0": 6.56,
+    "SB1": 3.77,
+    "SB2": 4.98,
+    "SB3": 5.46,
+    "SB4": 5.9
+   },
+   {
+    "afore": "Profuturo",
+    "SB0": 6.67,
+    "SB1": 4.91,
+    "SB2": 6.32,
+    "SB3": 7.26,
+    "SB4": 8.26
+   },
+   {
+    "afore": "SURA",
+    "SB0": 6.42,
+    "SB1": 4.25,
+    "SB2": 4.9,
+    "SB3": 6.68,
+    "SB4": 7.43
+   },
+   {
+    "afore": "XXI-Banorte",
+    "SB0": 6.52,
+    "SB1": 4.17,
+    "SB2": 4.37,
+    "SB3": 5.35,
+    "SB4": 5.9
+   },
+   {
+    "afore": "Sistema",
+    "SB0": 6.56,
+    "SB1": 4.49,
+    "SB2": 4.97,
+    "SB3": 6.05,
+    "SB4": 6.58
+   }
+  ]
+ },
+ "cuentas_por_afore": [
+  {
+   "afore": "Azteca",
+   "cuentas": 11967524
+  },
+  {
+   "afore": "Citibanamex",
+   "cuentas": 11765244
+  },
+  {
+   "afore": "Coppel",
+   "cuentas": 10407783
+  },
+  {
+   "afore": "Inbursa",
+   "cuentas": 1041412
+  },
+  {
+   "afore": "Invercap",
+   "cuentas": 2021176
+  },
+  {
+   "afore": "PensionISSSTE",
+   "cuentas": 2085947
+  },
+  {
+   "afore": "Principal",
+   "cuentas": 3024373
+  },
+  {
+   "afore": "Profuturo",
+   "cuentas": 4224092
+  },
+  {
+   "afore": "SURA",
+   "cuentas": 7646370
+  },
+  {
+   "afore": "XXI-Banorte",
+   "cuentas": 8696038
+  }
+ ],
+ "traspasos_netos_mdp": [
+  {
+   "afore": "Profuturo",
+   "neto": 24042.7
+  },
+  {
+   "afore": "Azteca",
+   "neto": 10382.3
+  },
+  {
+   "afore": "Citibanamex",
+   "neto": 2112.1
+  },
+  {
+   "afore": "XXI-Banorte",
+   "neto": 1722.8
+  },
+  {
+   "afore": "SURA",
+   "neto": -2953.1
+  },
+  {
+   "afore": "Inbursa",
+   "neto": -3036.2
+  },
+  {
+   "afore": "PensionISSSTE",
+   "neto": -4690.5
+  },
+  {
+   "afore": "Principal",
+   "neto": -3826.9
+  },
+  {
+   "afore": "MetLife",
+   "neto": -4663.9
+  },
+  {
+   "afore": "Coppel",
+   "neto": -5410.3
+  },
+  {
+   "afore": "Invercap",
+   "neto": -13678.9
+  }
+ ],
+ "recursos_canalizados_mmdp": {
+  "anio": 2018,
+  "imss": 192.591,
+  "issste": 34.845,
+  "ahorro_voluntario_solidario": 14.0,
+  "total": 241.436
+ },
+ "plusminusvalias_mmdp": [
+  {
+   "tipo": "Gubernamental Tasa Real",
+   "monto": 45.9165
+  },
+  {
+   "tipo": "Privados Nacionales",
+   "monto": 26.3527
+  },
+  {
+   "tipo": "Estructurados",
+   "monto": 8.5775
+  },
+  {
+   "tipo": "Otros (derivados, efectivo, otros gubernamentales)",
+   "monto": 7.3897
+  },
+  {
+   "tipo": "Gubernamental Tasa Nominal",
+   "monto": 2.5327
+  },
+  {
+   "tipo": "Deuda Internacional",
+   "monto": 0.9594
+  },
+  {
+   "tipo": "Mercancias",
+   "monto": -0.2469
+  },
+  {
+   "tipo": "FIBRAs",
+   "monto": -8.5989
+  },
+  {
+   "tipo": "Renta Variable Nacional",
+   "monto": -28.2663
+  },
+  {
+   "tipo": "Renta Variable Extranjera",
+   "monto": -63.672
+  },
+  {
+   "tipo": "SISTEMA",
+   "monto": -9.0554
+  }
+ ],
+ "notas": "Cuadro 3.1 (activos) y cuadros de cuentas/traspasos son imagenes; leidos visualmente del render de la pagina. Participacion % de AUM calculada (el cuadro no la da por AFORE). AUM total incluye SB0, SB1-SB4 y Siefores adicionales. 'ckd' = 'Estructurados' (CKD + CERPI juntos, 6.1%); cerpi no se desglosa. Gubernamental 51.4 = pesos 50.6 + divisas 0.7 (Cuadro 3.4). Composicion tomada de Cuadro 3.4 (resumen sistema). Extranjeros: % de activos totales a valor de mercado (Cuadro 3.9); Inbursa total 6.1. Traspasos netos: MetLife aparece (fusionada con Principal en 2018); periodo dic-2017 a nov-2018 segun nota de Cuadro 3.21. Recursos canalizados: grafico dice 'miles de millones' pero los valores son millones de pesos; convertido a mmdp. Plusvalias 2018 por tipo (Cuadro 3.18), convertidas a mmdp; total sistema -9.055 mmdp (minusvalia). | Verificaciones: AUM suma afores 3312.849 vs total 3312.850 (dif -0.001); composicion sistema suma 99.9; traspasos netos suman 0.1; cuentas suma 62,879,959"
+}

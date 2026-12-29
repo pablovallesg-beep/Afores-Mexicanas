@@ -1,0 +1,653 @@
+{
+ "periodo": "2012-12",
+ "fuente_url": "https://www.gob.mx/cms/uploads/attachment/file/61265/2012_16_trimestre_4.pdf",
+ "fuente_titulo": "Informe al Congreso 4T12",
+ "aum_total_mmdp": 1911.818,
+ "aum_por_afore": [
+  {
+   "afore": "Afirme Bajio",
+   "total_mmdp": 6.139,
+   "participacion_pct": 0.32
+  },
+  {
+   "afore": "Azteca",
+   "total_mmdp": 10.515,
+   "participacion_pct": 0.55
+  },
+  {
+   "afore": "Banamex",
+   "total_mmdp": 328.229,
+   "participacion_pct": 17.17
+  },
+  {
+   "afore": "Bancomer",
+   "total_mmdp": 286.148,
+   "participacion_pct": 14.97
+  },
+  {
+   "afore": "Coppel",
+   "total_mmdp": 64.69,
+   "participacion_pct": 3.38
+  },
+  {
+   "afore": "Inbursa",
+   "total_mmdp": 97.751,
+   "participacion_pct": 5.11
+  },
+  {
+   "afore": "Invercap",
+   "total_mmdp": 100.688,
+   "participacion_pct": 5.27
+  },
+  {
+   "afore": "MetLife",
+   "total_mmdp": 55.019,
+   "participacion_pct": 2.88
+  },
+  {
+   "afore": "PensionISSSTE",
+   "total_mmdp": 105.02,
+   "participacion_pct": 5.49
+  },
+  {
+   "afore": "Principal",
+   "total_mmdp": 128.642,
+   "participacion_pct": 6.73
+  },
+  {
+   "afore": "Profuturo",
+   "total_mmdp": 222.766,
+   "participacion_pct": 11.65
+  },
+  {
+   "afore": "SURA",
+   "total_mmdp": 259.558,
+   "participacion_pct": 13.58
+  },
+  {
+   "afore": "XXI-Banorte",
+   "total_mmdp": 246.654,
+   "participacion_pct": 12.9
+  }
+ ],
+ "composicion_sistema_pct": {
+  "gub": 54.0,
+  "privados_nac": 17.6,
+  "ckd": 3.5,
+  "cerpi": null,
+  "fibras": null,
+  "rv_nac": 9.2,
+  "deuda_intl": 2.3,
+  "rv_intl": 13.4,
+  "mercancias": null,
+  "otros": null
+ },
+ "composicion_por_afore_pct": [
+  {
+   "afore": "Banamex",
+   "intl_total_delta_pct": 18.0
+  },
+  {
+   "afore": "Bancomer",
+   "intl_total_delta_pct": 15.0
+  },
+  {
+   "afore": "SURA",
+   "intl_total_delta_pct": 19.1
+  },
+  {
+   "afore": "XXI-Banorte",
+   "intl_total_delta_pct": 14.4
+  },
+  {
+   "afore": "Profuturo",
+   "intl_total_delta_pct": 18.6
+  },
+  {
+   "afore": "Principal",
+   "intl_total_delta_pct": 12.2
+  },
+  {
+   "afore": "Invercap",
+   "intl_total_delta_pct": 18.1
+  },
+  {
+   "afore": "PensionISSSTE",
+   "intl_total_delta_pct": 11.0
+  },
+  {
+   "afore": "Inbursa",
+   "intl_total_delta_pct": 6.0
+  },
+  {
+   "afore": "Coppel",
+   "intl_total_delta_pct": 11.4
+  },
+  {
+   "afore": "MetLife",
+   "intl_total_delta_pct": 16.9
+  },
+  {
+   "afore": "Azteca",
+   "intl_total_delta_pct": 15.4
+  },
+  {
+   "afore": "Afirme Bajio",
+   "intl_total_delta_pct": 3.1
+  }
+ ],
+ "extranjeros_por_afore_pct": [
+  {
+   "afore": "Afirme Bajio",
+   "pct": 3.1
+  },
+  {
+   "afore": "Azteca",
+   "pct": 15.4
+  },
+  {
+   "afore": "Banamex",
+   "pct": 14.0
+  },
+  {
+   "afore": "Bancomer",
+   "pct": 11.0
+  },
+  {
+   "afore": "Coppel",
+   "pct": 11.2
+  },
+  {
+   "afore": "Inbursa",
+   "pct": 6.0
+  },
+  {
+   "afore": "Invercap",
+   "pct": 16.9
+  },
+  {
+   "afore": "MetLife",
+   "pct": 13.2
+  },
+  {
+   "afore": "PensionISSSTE",
+   "pct": 11.0
+  },
+  {
+   "afore": "Principal",
+   "pct": 12.1
+  },
+  {
+   "afore": "Profuturo",
+   "pct": 11.8
+  },
+  {
+   "afore": "SURA",
+   "pct": 12.7
+  },
+  {
+   "afore": "XXI-Banorte",
+   "pct": 9.6
+  },
+  {
+   "afore": "Sistema",
+   "pct": 11.9
+  }
+ ],
+ "rend_nominal_por_afore": {
+  "ventana": "ene-2009 a dic-2012, anualizado, rendimiento de gestion (Cuadro 4.8)",
+  "datos": [
+   {
+    "afore": "Invercap",
+    "pct": 14.4
+   },
+   {
+    "afore": "SURA",
+    "pct": 14.0
+   },
+   {
+    "afore": "Banamex",
+    "pct": 13.4
+   },
+   {
+    "afore": "Profuturo",
+    "pct": 13.0
+   },
+   {
+    "afore": "MetLife",
+    "pct": 12.8
+   },
+   {
+    "afore": "Bancomer",
+    "pct": 12.8
+   },
+   {
+    "afore": "Principal",
+    "pct": 12.6
+   },
+   {
+    "afore": "XXI-Banorte",
+    "pct": 12.6
+   },
+   {
+    "afore": "PensionISSSTE",
+    "pct": 12.0
+   },
+   {
+    "afore": "Azteca",
+    "pct": 11.4
+   },
+   {
+    "afore": "Coppel",
+    "pct": 10.6
+   },
+   {
+    "afore": "Afirme Bajio",
+    "pct": 9.9
+   },
+   {
+    "afore": "Inbursa",
+    "pct": 7.1
+   },
+   {
+    "afore": "Sistema",
+    "pct": 12.7
+   }
+  ]
+ },
+ "rend_real_por_afore": {
+  "ventana": "ene-2009 a dic-2012, anualizado, real, precios de gestion; solo por SIEFORE SB1-SB4 (Cuadro 4.12)",
+  "datos": [
+   {
+    "afore": "Afirme Bajio",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 4.8,
+     "SB2": 5.3,
+     "SB3": 6.1,
+     "SB4": 6.5
+    }
+   },
+   {
+    "afore": "Azteca",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 4.9,
+     "SB2": 6.7,
+     "SB3": 7.6,
+     "SB4": 7.5
+    }
+   },
+   {
+    "afore": "Banamex",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 6.5,
+     "SB2": 8.0,
+     "SB3": 9.0,
+     "SB4": 10.7
+    }
+   },
+   {
+    "afore": "Bancomer",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 6.4,
+     "SB2": 7.7,
+     "SB3": 9.0,
+     "SB4": 10.0
+    }
+   },
+   {
+    "afore": "Coppel",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 4.8,
+     "SB2": 6.0,
+     "SB3": 6.4,
+     "SB4": 6.7
+    }
+   },
+   {
+    "afore": "Inbursa",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 2.9,
+     "SB2": 3.0,
+     "SB3": 3.3,
+     "SB4": 3.6
+    }
+   },
+   {
+    "afore": "Invercap",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 7.7,
+     "SB2": 8.7,
+     "SB3": 10.2,
+     "SB4": 11.4
+    }
+   },
+   {
+    "afore": "MetLife",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 6.4,
+     "SB2": 7.9,
+     "SB3": 8.8,
+     "SB4": 9.9
+    }
+   },
+   {
+    "afore": "PensionISSSTE",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 6.7,
+     "SB2": 7.9,
+     "SB3": 8.7,
+     "SB4": 9.0
+    }
+   },
+   {
+    "afore": "Principal",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 6.4,
+     "SB2": 7.8,
+     "SB3": 8.6,
+     "SB4": 9.5
+    }
+   },
+   {
+    "afore": "Profuturo",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 7.0,
+     "SB2": 8.1,
+     "SB3": 8.7,
+     "SB4": 10.2
+    }
+   },
+   {
+    "afore": "SURA",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 6.6,
+     "SB2": 8.6,
+     "SB3": 10.0,
+     "SB4": 11.4
+    }
+   },
+   {
+    "afore": "XXI-Banorte",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 6.3,
+     "SB2": 7.8,
+     "SB3": 8.6,
+     "SB4": 9.4
+    }
+   },
+   {
+    "afore": "Sistema",
+    "pct": null,
+    "por_siefore": {
+     "SB1": 6.4,
+     "SB2": 7.6,
+     "SB3": 8.7,
+     "SB4": 9.8
+    }
+   }
+  ]
+ },
+ "irn": {
+  "fecha": "2012-12",
+  "nota": "Rendimiento Neto (IRN) SB1-SB4 (Cuadro 4.15), horizonte 60 meses",
+  "datos": [
+   {
+    "afore": "Afirme Bajio",
+    "SB1": 7.19,
+    "SB2": 7.79,
+    "SB3": 8.49,
+    "SB4": 8.89
+   },
+   {
+    "afore": "Azteca",
+    "SB1": 7.3,
+    "SB2": 9.27,
+    "SB3": 10.35,
+    "SB4": 10.06
+   },
+   {
+    "afore": "Banamex",
+    "SB1": 8.83,
+    "SB2": 10.66,
+    "SB3": 11.87,
+    "SB4": 13.62
+   },
+   {
+    "afore": "Bancomer",
+    "SB1": 9.31,
+    "SB2": 10.6,
+    "SB3": 12.01,
+    "SB4": 13.09
+   },
+   {
+    "afore": "Coppel",
+    "SB1": 7.09,
+    "SB2": 8.01,
+    "SB3": 8.46,
+    "SB4": 8.74
+   },
+   {
+    "afore": "Inbursa",
+    "SB1": 5.48,
+    "SB2": 5.89,
+    "SB3": 6.41,
+    "SB4": 6.86
+   },
+   {
+    "afore": "Invercap",
+    "SB1": 10.46,
+    "SB2": 11.99,
+    "SB3": 13.85,
+    "SB4": 15.21
+   },
+   {
+    "afore": "MetLife",
+    "SB1": 8.75,
+    "SB2": 10.9,
+    "SB3": 12.11,
+    "SB4": 13.47
+   },
+   {
+    "afore": "PensionISSSTE",
+    "SB1": 9.98,
+    "SB2": 11.35,
+    "SB3": 12.28,
+    "SB4": 12.47
+   },
+   {
+    "afore": "Principal",
+    "SB1": 9.02,
+    "SB2": 10.88,
+    "SB3": 11.79,
+    "SB4": 13.15
+   },
+   {
+    "afore": "Profuturo",
+    "SB1": 9.83,
+    "SB2": 11.22,
+    "SB3": 11.93,
+    "SB4": 13.7
+   },
+   {
+    "afore": "SURA",
+    "SB1": 9.05,
+    "SB2": 11.07,
+    "SB3": 12.58,
+    "SB4": 14.1
+   },
+   {
+    "afore": "XXI-Banorte",
+    "SB1": 8.98,
+    "SB2": 10.59,
+    "SB3": 11.49,
+    "SB4": 12.46
+   },
+   {
+    "afore": "Sistema",
+    "SB1": 9.13,
+    "SB2": 10.51,
+    "SB3": 11.68,
+    "SB4": 12.92
+   }
+  ]
+ },
+ "cuentas_por_afore": [
+  {
+   "afore": "Afirme Bajio",
+   "cuentas": 111943
+  },
+  {
+   "afore": "Azteca",
+   "cuentas": 259726
+  },
+  {
+   "afore": "Banamex",
+   "cuentas": 7904133
+  },
+  {
+   "afore": "Bancomer",
+   "cuentas": 4471605
+  },
+  {
+   "afore": "Coppel",
+   "cuentas": 3973378
+  },
+  {
+   "afore": "Inbursa",
+   "cuentas": 1096994
+  },
+  {
+   "afore": "Invercap",
+   "cuentas": 2922044
+  },
+  {
+   "afore": "MetLife",
+   "cuentas": 1076576
+  },
+  {
+   "afore": "PensionISSSTE",
+   "cuentas": 1016028
+  },
+  {
+   "afore": "Principal",
+   "cuentas": 3907589
+  },
+  {
+   "afore": "Profuturo",
+   "cuentas": 3054202
+  },
+  {
+   "afore": "SURA",
+   "cuentas": 6201686
+  },
+  {
+   "afore": "XXI-Banorte",
+   "cuentas": 12534571
+  }
+ ],
+ "traspasos_netos_mdp": null,
+ "traspasos_netos_cuentas": [
+  {
+   "afore": "Afirme Bajio",
+   "neto": 677,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "Azteca",
+   "neto": 33152,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "Banamex",
+   "neto": -29213,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "Bancomer",
+   "neto": -19500,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "Coppel",
+   "neto": 32634,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "Inbursa",
+   "neto": -13382,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "Invercap",
+   "neto": 34510,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "MetLife",
+   "neto": 2532,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "PensionISSSTE",
+   "neto": -2525,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "Principal",
+   "neto": -5110,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "Profuturo",
+   "neto": -15478,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "SURA",
+   "neto": -18668,
+   "periodo": "oct-dic 2012"
+  },
+  {
+   "afore": "XXI-Banorte",
+   "neto": 371,
+   "periodo": "oct-dic 2012"
+  }
+ ],
+ "recursos_canalizados_mmdp": {
+  "anio": 2012,
+  "total": null,
+  "cuarto_trimestre_2012": {
+   "imss_y_vol": 24.3511,
+   "issste_y_solidario": 11.3727,
+   "total": 35.7237
+  }
+ },
+ "plusminusvalias_mmdp": [
+  {
+   "tipo": "Plusvalia del anio 2012 (dic-2011 a dic-2012, sistema)",
+   "monto": 235.914
+  },
+  {
+   "tipo": "Flujos netos 2012 (referencia)",
+   "monto": 101.072
+  },
+  {
+   "tipo": "Plusvalia acumulada ene-2009 a dic-2012",
+   "monto": 574.7823
+  }
+ ],
+ "notas": "El 4T12 NO publica 'Activos netos por AFORE y SIEFORE'. aum_por_afore usa el Cuadro 7.1 (anexo) 'Total de Recursos Administrados por las AFORE' = RCV + ahorro voluntario/solidario + fondos de prevision social + capital de las AFORE, por AFORE (total 1,911.8 mmdp). Los activos netos de las SIEFORE del sistema son 1,903.2 mmdp (no desglosados por AFORE); el informe advierte que desde jul-2012 los recursos administrados ya no equivalen a activos netos. Participacion % calculada. 13 AFORE: incluye Bancomer (fusionada con XXI Banorte en ene-2013) y Afirme Bajio. Profuturo impreso 'Profuturo GNP'; Afirme Bajio como 'Afirme' en Cuadro 4.6. Composicion sistema (Cuadro 4.3 total; resumen tomado de Grafica 1.5 del 4T13): gub 54.0 = pesos 52.4 + divisas 1.6; 'Estructurados' 3.5 (CKD); no hay renglon de mercancias en 2012 (null). composicion_por_afore_pct: solo % de instrumentos internacionales por AFORE con exposicion delta (Grafica 4.12). Montos netos traspasados por AFORE no publicados; solo cuentas netas oct-dic 2012 (Cuadro 7.4); el Cuadro 2.35 tambien da netos de los ultimos cuatro bimestres. Recursos canalizados anuales no publicados; solo el flujo del 4T12 (Cuadro 3.2). | Verificaciones: AUM suma afores 1911.819 vs total 1911.818 (dif 0.001); composicion sistema suma 100.0; cuentas suma 48,530,475"
+}

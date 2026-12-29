@@ -1,0 +1,805 @@
+{
+ "periodo": "2021-12",
+ "fuente_url": "https://www.gob.mx/cms/uploads/attachment/file/707458/Informe_Trimestral_4T21.pdf",
+ "fuente_titulo": "Informe al Congreso 4T21",
+ "aum_total_mmdp": 5235.9,
+ "aum_por_afore": [
+  {
+   "afore": "Azteca",
+   "total_mmdp": 209.4,
+   "participacion_pct": 4.0
+  },
+  {
+   "afore": "Citibanamex",
+   "total_mmdp": 848.4,
+   "participacion_pct": 16.2
+  },
+  {
+   "afore": "Coppel",
+   "total_mmdp": 380.2,
+   "participacion_pct": 7.3
+  },
+  {
+   "afore": "Inbursa",
+   "total_mmdp": 156.7,
+   "participacion_pct": 3.0
+  },
+  {
+   "afore": "Invercap",
+   "total_mmdp": 243.6,
+   "participacion_pct": 4.7
+  },
+  {
+   "afore": "PensionISSSTE",
+   "total_mmdp": 344.7,
+   "participacion_pct": 6.6
+  },
+  {
+   "afore": "Principal",
+   "total_mmdp": 320.5,
+   "participacion_pct": 6.1
+  },
+  {
+   "afore": "Profuturo",
+   "total_mmdp": 851.8,
+   "participacion_pct": 16.3
+  },
+  {
+   "afore": "SURA",
+   "total_mmdp": 788.2,
+   "participacion_pct": 15.1
+  },
+  {
+   "afore": "XXI Banorte",
+   "total_mmdp": 1092.5,
+   "participacion_pct": 20.9
+  }
+ ],
+ "composicion_sistema_pct": {
+  "gub": 50.8,
+  "privados_nac": 15.0,
+  "ckd": null,
+  "cerpi": null,
+  "estructurados_ckd_cerpi": 6.7,
+  "fibras": 2.6,
+  "rv_nac": 6.5,
+  "deuda_intl": 0.7,
+  "rv_intl": 14.4,
+  "mercancias": 0.4,
+  "otros": 3.0
+ },
+ "composicion_por_afore_pct": null,
+ "extranjeros_por_afore_pct": [
+  {
+   "afore": "Azteca",
+   "pct": 19.1
+  },
+  {
+   "afore": "Citibanamex",
+   "pct": 13.5
+  },
+  {
+   "afore": "Coppel",
+   "pct": 18.4
+  },
+  {
+   "afore": "Inbursa",
+   "pct": 14.3
+  },
+  {
+   "afore": "Invercap",
+   "pct": 16.8
+  },
+  {
+   "afore": "PensionISSSTE",
+   "pct": 14.2
+  },
+  {
+   "afore": "Principal",
+   "pct": 14.6
+  },
+  {
+   "afore": "Profuturo",
+   "pct": 15.7
+  },
+  {
+   "afore": "SURA",
+   "pct": 16.6
+  },
+  {
+   "afore": "XXI Banorte",
+   "pct": 15.8
+  },
+  {
+   "afore": "Sistema",
+   "pct": 15.7
+  }
+ ],
+ "rend_nominal_por_afore": {
+  "ventana": "ene-2009 a dic-2021",
+  "datos": [
+   {
+    "afore": "Profuturo",
+    "pct": 9.9
+   },
+   {
+    "afore": "SURA",
+    "pct": 9.8
+   },
+   {
+    "afore": "Citibanamex",
+    "pct": 9.5
+   },
+   {
+    "afore": "Principal",
+    "pct": 9.0
+   },
+   {
+    "afore": "XXI-Banorte",
+    "pct": 8.8
+   },
+   {
+    "afore": "Coppel",
+    "pct": 8.7
+   },
+   {
+    "afore": "Invercap",
+    "pct": 8.6
+   },
+   {
+    "afore": "Azteca",
+    "pct": 8.5
+   },
+   {
+    "afore": "PensionISSSTE",
+    "pct": 8.5
+   },
+   {
+    "afore": "Inbursa",
+    "pct": 7.1
+   },
+   {
+    "afore": "Sistema",
+    "pct": 9.2
+   }
+  ]
+ },
+ "rend_real_por_afore": {
+  "ventana": "ene-2009 a dic-2021",
+  "datos": null,
+  "por_siefore": {
+   "siefores": [
+    "SB Pensiones",
+    "SB 55-59",
+    "SB 60-64",
+    "SB 65-69",
+    "SB 70-74",
+    "SB 75-79",
+    "SB 80-84",
+    "SB 85-89",
+    "SB 90-94",
+    "SB Inicial"
+   ],
+   "datos": [
+    {
+     "afore": "Azteca",
+     "v": [
+      2.2,
+      3.0,
+      3.9,
+      3.9,
+      4.1,
+      4.3,
+      4.4,
+      4.6,
+      4.6,
+      4.5
+     ]
+    },
+    {
+     "afore": "Citibanamex",
+     "v": [
+      2.2,
+      3.2,
+      4.0,
+      4.4,
+      4.9,
+      5.2,
+      5.7,
+      5.9,
+      5.9,
+      5.7
+     ]
+    },
+    {
+     "afore": "Coppel",
+     "v": [
+      2.4,
+      2.8,
+      3.9,
+      3.9,
+      4.0,
+      4.3,
+      4.5,
+      4.7,
+      4.7,
+      4.6
+     ]
+    },
+    {
+     "afore": "Inbursa",
+     "v": [
+      2.2,
+      2.7,
+      2.7,
+      2.7,
+      2.9,
+      3.1,
+      3.2,
+      3.4,
+      3.4,
+      3.3
+     ]
+    },
+    {
+     "afore": "Invercap",
+     "v": [
+      1.9,
+      3.4,
+      3.7,
+      3.8,
+      4.1,
+      4.4,
+      4.8,
+      4.9,
+      5.0,
+      4.9
+     ]
+    },
+    {
+     "afore": "PensionISSSTE",
+     "v": [
+      2.0,
+      3.6,
+      4.1,
+      4.1,
+      4.3,
+      4.5,
+      4.5,
+      4.6,
+      4.7,
+      4.5
+     ]
+    },
+    {
+     "afore": "Principal",
+     "v": [
+      2.2,
+      3.2,
+      4.3,
+      4.4,
+      4.7,
+      5.0,
+      5.2,
+      5.5,
+      5.4,
+      5.4
+     ]
+    },
+    {
+     "afore": "Profuturo",
+     "v": [
+      1.8,
+      3.7,
+      5.0,
+      5.0,
+      5.3,
+      5.6,
+      6.3,
+      6.6,
+      6.6,
+      6.6
+     ]
+    },
+    {
+     "afore": "SURA",
+     "v": [
+      2.3,
+      3.6,
+      4.8,
+      4.8,
+      5.2,
+      5.5,
+      6.1,
+      6.4,
+      6.4,
+      6.4
+     ]
+    },
+    {
+     "afore": "XXI-Banorte",
+     "v": [
+      2.2,
+      3.3,
+      4.2,
+      4.3,
+      4.5,
+      4.7,
+      5.1,
+      5.3,
+      5.2,
+      5.1
+     ]
+    },
+    {
+     "afore": "Promedio del Sistema",
+     "v": [
+      2.1,
+      3.4,
+      4.3,
+      4.4,
+      4.7,
+      5.0,
+      5.4,
+      5.6,
+      5.5,
+      5.2
+     ]
+    }
+   ]
+  }
+ },
+ "irn": {
+  "siefores": [
+   "SB Pensiones",
+   "SB 55-59",
+   "SB 60-64",
+   "SB 65-69",
+   "SB 70-74",
+   "SB 75-79",
+   "SB 80-84",
+   "SB 85-89",
+   "SB 90-94",
+   "SB Inicial"
+  ],
+  "fecha": "2021-12",
+  "datos": [
+   {
+    "afore": "Azteca",
+    "v": [
+     3.4,
+     4.1,
+     4.5,
+     4.5,
+     4.5,
+     4.6,
+     4.7,
+     4.9,
+     4.9,
+     4.8
+    ]
+   },
+   {
+    "afore": "Citibanamex",
+    "v": [
+     3.5,
+     3.8,
+     4.0,
+     4.8,
+     5.6,
+     5.9,
+     6.1,
+     6.3,
+     6.1,
+     5.8
+    ]
+   },
+   {
+    "afore": "Coppel",
+    "v": [
+     3.3,
+     3.8,
+     4.5,
+     4.4,
+     4.7,
+     5.0,
+     5.2,
+     5.4,
+     5.3,
+     5.1
+    ]
+   },
+   {
+    "afore": "Inbursa",
+    "v": [
+     3.4,
+     4.3,
+     4.2,
+     4.1,
+     4.3,
+     4.5,
+     4.7,
+     4.9,
+     4.9,
+     4.7
+    ]
+   },
+   {
+    "afore": "Invercap",
+    "v": [
+     3.2,
+     3.6,
+     3.6,
+     3.6,
+     3.8,
+     4.0,
+     4.5,
+     4.6,
+     4.7,
+     4.4
+    ]
+   },
+   {
+    "afore": "PensionISSSTE",
+    "v": [
+     3.7,
+     4.5,
+     4.7,
+     4.7,
+     4.7,
+     4.9,
+     4.9,
+     4.9,
+     5.1,
+     4.8
+    ]
+   },
+   {
+    "afore": "Principal",
+    "v": [
+     3.3,
+     3.8,
+     4.7,
+     5.0,
+     5.3,
+     5.7,
+     5.7,
+     6.0,
+     5.9,
+     5.7
+    ]
+   },
+   {
+    "afore": "Profuturo",
+    "v": [
+     3.2,
+     4.3,
+     5.6,
+     5.6,
+     5.9,
+     6.3,
+     6.8,
+     7.1,
+     7.0,
+     6.9
+    ]
+   },
+   {
+    "afore": "SURA",
+    "v": [
+     3.9,
+     4.4,
+     5.3,
+     5.3,
+     5.7,
+     5.9,
+     6.3,
+     6.6,
+     6.5,
+     6.5
+    ]
+   },
+   {
+    "afore": "XXI-Banorte",
+    "v": [
+     3.5,
+     4.0,
+     4.9,
+     5.1,
+     5.3,
+     5.6,
+     6.1,
+     6.2,
+     6.1,
+     5.8
+    ]
+   },
+   {
+    "afore": "Promedio del Sistema",
+    "v": [
+     3.5,
+     4.2,
+     4.8,
+     5.0,
+     5.3,
+     5.6,
+     5.9,
+     6.0,
+     5.9,
+     5.5
+    ]
+   }
+  ]
+ },
+ "cuentas_por_afore": [
+  {
+   "afore": "Azteca",
+   "cuentas": 16265616,
+   "registrados": 7310958,
+   "asignados_siefore": 107498,
+   "asignados_banxico": 8847160,
+   "participacion_pct": 12.05
+  },
+  {
+   "afore": "Citibanamex",
+   "cuentas": 9615625,
+   "registrados": 8798722,
+   "asignados_siefore": 816903,
+   "asignados_banxico": 0,
+   "participacion_pct": 15.61
+  },
+  {
+   "afore": "Coppel",
+   "cuentas": 13950552,
+   "registrados": 12780083,
+   "asignados_siefore": 1170469,
+   "asignados_banxico": 0,
+   "participacion_pct": 22.65
+  },
+  {
+   "afore": "Inbursa",
+   "cuentas": 1173820,
+   "registrados": 1058904,
+   "asignados_siefore": 114916,
+   "asignados_banxico": 0,
+   "participacion_pct": 1.91
+  },
+  {
+   "afore": "Invercap",
+   "cuentas": 2113963,
+   "registrados": 1980884,
+   "asignados_siefore": 133079,
+   "asignados_banxico": 0,
+   "participacion_pct": 3.43
+  },
+  {
+   "afore": "PensionISSSTE",
+   "cuentas": 3505644,
+   "registrados": 1753869,
+   "asignados_siefore": 1751775,
+   "asignados_banxico": 0,
+   "participacion_pct": 5.69
+  },
+  {
+   "afore": "Principal",
+   "cuentas": 2570570,
+   "registrados": 2407069,
+   "asignados_siefore": 163501,
+   "asignados_banxico": 0,
+   "participacion_pct": 4.17
+  },
+  {
+   "afore": "Profuturo",
+   "cuentas": 6023185,
+   "registrados": 3454105,
+   "asignados_siefore": 2569080,
+   "asignados_banxico": 0,
+   "participacion_pct": 9.78
+  },
+  {
+   "afore": "SURA",
+   "cuentas": 7002306,
+   "registrados": 4587567,
+   "asignados_siefore": 2414739,
+   "asignados_banxico": 0,
+   "participacion_pct": 11.37
+  },
+  {
+   "afore": "XXI Banorte",
+   "cuentas": 8215052,
+   "registrados": 7807653,
+   "asignados_siefore": 407399,
+   "asignados_banxico": 0,
+   "participacion_pct": 13.34
+  }
+ ],
+ "traspasos_netos_mdp": [
+  {
+   "afore": "Profuturo",
+   "recibidos": 70449.0,
+   "cedidos": 44901.0,
+   "neto": 25548.0
+  },
+  {
+   "afore": "Azteca",
+   "recibidos": 47324.0,
+   "cedidos": 22665.0,
+   "neto": 24659.0
+  },
+  {
+   "afore": "SURA",
+   "recibidos": 65464.0,
+   "cedidos": 46353.0,
+   "neto": 19111.0
+  },
+  {
+   "afore": "Invercap",
+   "recibidos": 39375.0,
+   "cedidos": 34714.0,
+   "neto": 4661.0
+  },
+  {
+   "afore": "Coppel",
+   "recibidos": 35780.0,
+   "cedidos": 32342.0,
+   "neto": 3439.0
+  },
+  {
+   "afore": "Principal",
+   "recibidos": 35289.0,
+   "cedidos": 36758.0,
+   "neto": -1469.0
+  },
+  {
+   "afore": "Inbursa",
+   "recibidos": 12964.0,
+   "cedidos": 15754.0,
+   "neto": -2790.0
+  },
+  {
+   "afore": "PensionISSSTE",
+   "recibidos": 12844.0,
+   "cedidos": 17363.0,
+   "neto": -4520.0
+  },
+  {
+   "afore": "XXI Banorte",
+   "recibidos": 58324.0,
+   "cedidos": 82453.0,
+   "neto": -24129.0
+  },
+  {
+   "afore": "Citibanamex",
+   "recibidos": 33622.0,
+   "cedidos": 78133.0,
+   "neto": -44510.0
+  }
+ ],
+ "recursos_canalizados_mmdp": {
+  "anios": [
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021
+  ],
+  "rcv_imss": [
+   114.98,
+   143.558,
+   146.085,
+   158.839,
+   174.089,
+   192.617,
+   209.541,
+   224.419,
+   249.817
+  ],
+  "rcv_issste": [
+   22.355,
+   24.539,
+   26.617,
+   30.539,
+   30.825,
+   34.845,
+   36.314,
+   40.03,
+   42.494
+  ],
+  "voluntario": [
+   6.188,
+   7.672,
+   9.658,
+   11.223,
+   12.612,
+   14.001,
+   16.18,
+   19.931,
+   27.746
+  ]
+ },
+ "plusminusvalias_mmdp": [
+  {
+   "tipo": "Gubernamental Tasa Real",
+   "monto": 70.267,
+   "monto_mdp": 70267.0,
+   "pct_recursos": 1.34
+  },
+  {
+   "tipo": "Privados Nacionales",
+   "monto": 14.532,
+   "monto_mdp": 14532.0,
+   "pct_recursos": 0.28
+  },
+  {
+   "tipo": "Estructurados",
+   "monto": 21.783,
+   "monto_mdp": 21783.0,
+   "pct_recursos": 0.42
+  },
+  {
+   "tipo": "Otros",
+   "monto": 22.206,
+   "monto_mdp": 22206.0,
+   "pct_recursos": 0.42
+  },
+  {
+   "tipo": "Gubernamental Tasa Nominal",
+   "monto": -29.461,
+   "monto_mdp": -29461.0,
+   "pct_recursos": -0.56
+  },
+  {
+   "tipo": "Deuda Internacional",
+   "monto": 2.147,
+   "monto_mdp": 2147.0,
+   "pct_recursos": 0.04
+  },
+  {
+   "tipo": "Mercancías",
+   "monto": 0.656,
+   "monto_mdp": 656.0,
+   "pct_recursos": 0.01
+  },
+  {
+   "tipo": "FIBRAs",
+   "monto": 16.264,
+   "monto_mdp": 16264.0,
+   "pct_recursos": 0.31
+  },
+  {
+   "tipo": "Renta Variable Nacional",
+   "monto": 61.307,
+   "monto_mdp": 61307.0,
+   "pct_recursos": 1.17
+  },
+  {
+   "tipo": "Mandatos",
+   "monto": 13.847,
+   "monto_mdp": 13847.0,
+   "pct_recursos": 0.26
+  },
+  {
+   "tipo": "Renta Variable Extranjera",
+   "monto": 207.854,
+   "monto_mdp": 207854.0,
+   "pct_recursos": 3.97
+  },
+  {
+   "tipo": "Rend. x trading y amortización",
+   "monto": -49.11,
+   "monto_mdp": -49110.0,
+   "pct_recursos": -0.94
+  },
+  {
+   "tipo": "Sistema",
+   "monto": 352.291,
+   "monto_mdp": 352291.0,
+   "pct_recursos": 6.73
+  }
+ ],
+ "notas": "Siefores generacionales (SB0/Pensiones, 55-59 ... 90-94, Inicial). En este informe la numeracion de cuadros es 3-x (Cuadro 3-1 activos, 3-3 cartera, 3-4 composicion de inversiones, 3-9 valores extranjeros, 3-13 rend nominal, 3-17 real por Siefore, IRN, 3-20 cuentas, 3-22 montos traspasados). CKD y CERPI no se desglosan: se reportan juntos como 'Estructurados' (ckd y cerpi = null; ver campo estructurados_ckd_cerpi). 'fibras' incluye FIBRA E (no hay desglose). privados_nac tomado del Cuadro 3-4 (excluye estructurados, FIBRAS y RV nacional). No hay cuadro de composicion de cartera por Afore (composicion_por_afore_pct = null). Rendimiento real solo existe por Afore y Siefore (sin cifra agregada por Afore): datos = null, ver rend_real_por_afore.por_siefore. Traspasos: neto con signo calculado como recibidos - cedidos (el texto omite el signo negativo). Banamex aparece como 'Citibanamex'; PENSIONISSSTE como 'PensionISSSTE'. Cuentas: Azteca incluye cuentas asignadas con recursos en Banco de Mexico (Prestadora de Servicios); participacion_pct del cuadro excluye esas cuentas. recursos_canalizados en mmdp (cuadro original en millones de pesos). Plusvalias 2021: Cuadro 3-18 (ene-dic 2021); incluye renglon 'Rend. x trading y amortizacion'. Flujos netos 2021: 173,793 mdp; plusvalias 352,291 mdp. Recursos canalizados 2021 (IMSS 249.8, vol 27.7) fueron revisados en el informe 4T22 (237.0 y 26.0). Sin fusiones de Afore en 2021. Check AUM: suma Afores 5236.0 vs total 5235.9 (dif 0.1). Suma participaciones 100.2%. Check composicion: suma 100.10%. Suma traspasos netos 0 mdp (debe ~0). Suma plusvalias por tipo 352,292 mdp vs Sistema 352,291."
+}
